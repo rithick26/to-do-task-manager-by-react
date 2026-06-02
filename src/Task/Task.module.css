@@ -1,0 +1,29 @@
+.card{
+    background-color: #FFFFFF;
+    padding: 5px;
+    margin: 10px;
+    color: #334155;
+    border-radius: 10px;
+    text-align: center;
+    position: relative;
+    border: 3px solid black;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+
+
+.buttons{
+    position: absolute;
+    top: 40px;
+    right: 30px;
+    display: flex;
+    gap: 10px;
+    align-items: right;
+}
+
+.completed{
+    text-decoration: line-through;
+    opacity: 0.6;
+    color: #94A3B8;
+    
+}

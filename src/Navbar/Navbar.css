@@ -1,0 +1,33 @@
+.Navbar h1{
+    color:#2563EB;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.Navbar button{
+    background-color: #2563EB;
+    color: white;
+    border: 3px solid black;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.Navbar button:hover{
+    background-color: #1D4ED8;
+}
+
+.Navbar input{
+    padding: 10px;
+    border: 3px solid black;
+    border-radius: 5px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin-right: 10px;
+}
+
+.Navbar{
+    background-color: #FFFFFF;
+    padding: 20px;
+    border-radius: 20px;
+    border: 5px solid black;
+}

@@ -1,0 +1,11 @@
+.Footer{
+    background-color: #0F172A;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    bottom: 0;
+    width: 90%;
+    margin: 0 auto;
+    border-radius: 10px;
+    margin-top: auto;
+}
